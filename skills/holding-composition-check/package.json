@@ -1,0 +1,13 @@
+{
+  "name": "stockbit-holding-composition",
+  "version": "1.0.0",
+  "description": "Stockbit holding composition fetcher for OpenClaw",
+  "main": "scripts/fetch_holding.js",
+  "scripts": {
+    "start": "node scripts/fetch_holding.js",
+    "setup": "npm install && npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0"
+  }
+}
